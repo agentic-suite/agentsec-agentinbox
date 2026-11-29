@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived. This project has moved to [agentsec-core](https://github.com/agentic-suite/agentsec-core)** (import tag `import/agentinbox`). This repository is archived and no longer maintained.
+
 # agentinbox
 
 [![CI](https://github.com/agentic-suite/agentsec-agentinbox/actions/workflows/ci.yml/badge.svg)](https://github.com/agentic-suite/agentsec-agentinbox/actions/workflows/ci.yml)
